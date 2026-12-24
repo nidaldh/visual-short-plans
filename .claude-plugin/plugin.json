@@ -1,0 +1,8 @@
+{
+  "name": "visual-short-plans",
+  "version": "1.0.0",
+  "description": "Makes Claude present plans, designs, finished work and decisions with something to look at, very few words, and one decision at a time.",
+  "author": { "name": "Nidal Dahabra", "url": "https://github.com/nidaldh" },
+  "repository": "https://github.com/nidaldh/visual-short-plans",
+  "license": "MIT"
+}

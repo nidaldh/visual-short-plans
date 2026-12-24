@@ -1,0 +1,12 @@
+{
+  "name": "visual-short-plans",
+  "description": "Short, visual plans, reports and decisions for Claude Code.",
+  "owner": { "name": "Nidal Dahabra", "url": "https://github.com/nidaldh" },
+  "plugins": [
+    {
+      "name": "visual-short-plans",
+      "source": "./",
+      "description": "Makes Claude present plans, designs, finished work and decisions with something to look at, very few words, and one decision at a time."
+    }
+  ]
+}
